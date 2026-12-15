@@ -1,14 +1,14 @@
 import { useState } from 'react';
 
 export const App = () => {
-  const [count, setCount] = useState(0);
+  const [count, count] = useState(0);
 
   const addOne = () => {
-    setCount(count => setCount + 1);
+    setCount(count => count + 1);
   };
 
   const add100 = () => {
-    setCount(count => setCount + 100);
+    setCount(count => count + 100);
   };
 
   // DON'T change the code below
